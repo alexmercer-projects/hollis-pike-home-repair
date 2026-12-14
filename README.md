@@ -6,7 +6,7 @@ This is a concept demo. Hollis & Pike is not a real company. Names, prices, the 
 
 ## View it
 
-Live demo: https://alexmercer-projects.github.io/hollis-pike-home-repair/
+Live demo: https://alexmercerprojects.com/hollis-pike-home-repair/
 
 Or open `docs/index.html` in a browser. There is no build step.
 
